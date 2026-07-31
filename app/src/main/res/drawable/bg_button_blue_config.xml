@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/tap_button_ripple">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/opt2_primary" />
+            <corners android:radius="@dimen/_8sdp" />
+        </shape>
+    </item>
+</ripple>

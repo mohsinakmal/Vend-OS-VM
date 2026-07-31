@@ -1,0 +1,13 @@
+- [x] **Database Layer Updates**
+    - [x] Add `COL_SYNC_STATUS` to `DatabaseContract.java` and bump version to 8
+    - [x] Update `OrderMaster.java` with `syncStatus` field
+    - [x] Update `VendingDatabase.java` to support `syncStatus` mapping and pending orders retrieval
+    - [x] Update `DatabaseHelper.java` for version 8 upgrade
+- [x] **Connectivity & Sync Layer**
+    - [x] Create `ConnectivityHelper.java` to monitor network changes
+    - [x] Update `SendOrderTask.java` with offline logic and `syncPendingOrders` static method
+- [x] **Integration**
+    - [x] Initialize `ConnectivityHelper` in `MainActivity.java`
+- [x] **Verification**
+    - [x] Verify offline order saving and local quantity decrement
+    - [x] Verify background sync when coming back online

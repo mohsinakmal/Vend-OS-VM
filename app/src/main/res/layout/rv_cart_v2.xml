@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/_4sdp"
+    android:layout_marginEnd="@dimen/_4sdp"
+    android:layout_marginBottom="@dimen/_10sdp">
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cartItemCard"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/_54sdp"
+        app:cardBackgroundColor="@color/white"
+        app:cardCornerRadius="@dimen/_6sdp"
+        app:strokeColor="#E8E9ED"
+        app:strokeWidth="1dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingStart="@dimen/_18sdp"
+            android:paddingTop="@dimen/_12sdp"
+            android:paddingEnd="@dimen/_16sdp"
+            android:paddingBottom="@dimen/_12sdp">
+
+            <!-- Product image -->
+            <ImageView
+                android:id="@+id/ivItem"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="match_parent"
+                android:adjustViewBounds="true"
+                android:contentDescription="@string/product_image"
+                android:scaleType="fitCenter"
+                android:src="@drawable/lays_prod"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:src="@drawable/lays_prod" />
+
+            <!-- Product information -->
+            <LinearLayout
+                android:id="@+id/llDetails"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_18sdp"
+                android:layout_marginEnd="@dimen/_12sdp"
+                android:gravity="center_vertical"
+                android:orientation="vertical"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/clControls"
+                app:layout_constraintStart_toEndOf="@id/ivItem"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:id="@+id/tvItem"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/manrope_extra_bold"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:text="Coca Cola"
+                    android:textColor="@color/dark_black"
+                    android:textSize="@dimen/_7sdp"
+                    android:textStyle="bold"
+                    tools:text="Coca Cola" />
+
+                <TextView
+                    android:id="@+id/tvProductSize"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:fontFamily="@font/manrope_regular"
+                    android:includeFontPadding="false"
+                    android:text="330ml"
+                    android:textColor="#667085"
+                    android:textSize="@dimen/_5sdp"
+                    tools:text="330ml" />
+
+                <TextView
+                    android:id="@+id/tvPrice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_4sdp"
+                    android:fontFamily="@font/manrope_extra_bold"
+                    android:includeFontPadding="false"
+                    android:text="Rs. 290"
+                    android:textColor="@color/app_logo"
+                    android:textSize="@dimen/_7sdp"
+                    android:textStyle="bold"
+                    tools:text="Rs. 290" />
+
+            </LinearLayout>
+
+            <!-- Quantity controls and delete button -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/clControls"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <!-- Minus button -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/decrementCard"
+                    android:layout_width="@dimen/_20sdp"
+                    android:layout_height="@dimen/_20sdp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
+                    app:cardBackgroundColor="@color/white"
+                    app:cardCornerRadius="@dimen/_7sdp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="#E1E4EA"
+                    app:strokeWidth="@dimen/_1sdp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <ImageView
+                        android:id="@+id/decrementImg"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:clickable="false"
+                        android:contentDescription="@string/decrease_quantity"
+                        android:padding="@dimen/_9sdp"
+                        android:src="@drawable/ic_minus"
+                        app:tint="@color/opt2_primary" />
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Quantity -->
+                <TextView
+                    android:id="@+id/qtyTxt"
+                    android:layout_width="@dimen/_17sdp"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/manrope_extra_bold"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:text="1"
+                    android:textColor="#111827"
+                    android:textSize="@dimen/_9sdp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="@id/decrementCard"
+                    app:layout_constraintStart_toEndOf="@id/decrementCard"
+                    app:layout_constraintTop_toTopOf="@id/decrementCard"
+                    tools:text="1" />
+
+                <!-- Plus button -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/incrementCard"
+                    android:layout_width="@dimen/_20sdp"
+                    android:layout_height="@dimen/_20sdp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
+                    app:cardBackgroundColor="#F1F2FF"
+                    app:cardCornerRadius="@dimen/_7sdp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="#C8CBF4"
+                    app:strokeWidth="@dimen/_1sdp"
+                    app:layout_constraintBottom_toBottomOf="@id/decrementCard"
+                    app:layout_constraintStart_toEndOf="@id/qtyTxt"
+                    app:layout_constraintTop_toTopOf="@id/decrementCard">
+
+                    <ImageView
+                        android:id="@+id/incrementImg"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:clickable="false"
+                        android:contentDescription="@string/increase_quantity"
+                        android:padding="@dimen/_7sdp"
+                        android:src="@drawable/ic_plus"
+                        app:tint="@color/opt2_primary" />
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Delete -->
+                <ImageView
+                    android:id="@+id/ivCross"
+                    android:layout_width="@dimen/_15sdp"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginStart="@dimen/_3sdp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:clickable="true"
+                    android:contentDescription="@string/remove_product"
+                    android:focusable="true"
+                    android:padding="@dimen/_2sdp"
+                    android:src="@drawable/ic_delete_outline"
+                    android:visibility="visible"
+                    app:layout_constraintBottom_toBottomOf="@id/incrementCard"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/incrementCard"
+                    app:layout_constraintTop_toTopOf="@id/incrementCard"
+                    app:tint="#FF4147" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

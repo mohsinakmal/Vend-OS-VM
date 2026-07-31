@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@+id/homeFragment">
+
+
+    <fragment
+        android:id="@+id/configFragment"
+        android:name="com.linkitsoft.vend_di_gent.Fragments.ConfigFragment"
+        android:label="Config Fragment"
+        tools:layout="@layout/config_fragment" />
+
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.linkitsoft.vend_di_gent.Fragments.HomeFragment"
+        android:label="Home Fragment"
+        tools:layout="@layout/home_fragment">
+
+        <action
+            android:id="@+id/action_homeFragment_to_productsFragment"
+            app:destination="@id/productsFragment"
+            app:enterAnim="@anim/slide_up"
+            app:exitAnim="@android:anim/fade_out"
+            app:popEnterAnim="@android:anim/fade_in"
+            app:popExitAnim="@anim/slide_bottom" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/productsFragment"
+        android:name="com.linkitsoft.vend_di_gent.Fragments.ProductsFragment"
+        android:label="Products Fragment"
+        tools:layout="@layout/product_screen_fragment" />
+
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.linkitsoft.vend_di_gent.Fragments.CartFragment"
+        android:label="Cart Fragment"
+        tools:layout="@layout/cart_fragment" />
+
+    <fragment
+        android:id="@+id/paymentFragment"
+        android:name="com.linkitsoft.vend_di_gent.Fragments.PaymentFragment"
+        android:label="Payment Fragment"
+        tools:layout="@layout/payment_fragment" />
+
+    <fragment
+        android:id="@+id/dispenseFragment"
+        android:name="com.linkitsoft.vend_di_gent.Fragments.DispenseFragment"
+        android:label="Dispense Fragment"
+        tools:layout="@layout/dispense_fragment" />
+
+    <fragment
+        android:id="@+id/paymentSuccesfulFragment"
+        android:name="com.linkitsoft.vend_di_gent.Fragments.PaymentSuccessfulFragment"
+        android:label="Payment Succesful Fragment"
+        tools:layout="@layout/payment_successful_fragment" />
+
+
+
+
+
+</navigation>

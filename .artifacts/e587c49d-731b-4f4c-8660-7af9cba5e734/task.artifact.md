@@ -1,0 +1,10 @@
+- [x] Update base theme in `values/themes.xml` to Material Components
+- [x] Update base theme in `values-night/themes.xml` to Material Components
+- [x] Ensure `colorAccent` is defined in themes
+- [x] Verify `sl_product_card_stroke.xml` references
+- [x] Run build to verify resource compilation
+- [x] Final verification of the UI if possible (via build output)
+- [x] Update `product_screen_fragment_v2.xml` to add featured product pane
+- [x] Update `bg_featured_badge.xml` for blue styling
+- [x] Update `ProductsFragment.java` to initialize and manage featured product UI
+- [x] Restore Banner section and fix constraints in `product_screen_fragment_v2.xml`

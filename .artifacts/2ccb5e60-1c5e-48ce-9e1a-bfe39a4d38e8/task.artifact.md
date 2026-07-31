@@ -1,0 +1,4 @@
+- [x] Update `CartFragment.java` to navigate back when cart is empty
+- [x] Update `ProductDetailAdapter.java` to fix selection icon issue
+- [x] Update `ProductsFragment.java` with `onResume` to sync UI
+- [x] Verify fixes

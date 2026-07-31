@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="55dp"
+    android:height="55dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Red Circle -->
+    <path
+        android:fillColor="#FF3B30"
+        android:pathData="M12,2 a10,10 0 1,0 0.00001,0" />
+
+    <!-- White Cross -->
+    <path
+        android:pathData="M8,8 L16,16 M16,8 L8,16"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"/>
+</vector>

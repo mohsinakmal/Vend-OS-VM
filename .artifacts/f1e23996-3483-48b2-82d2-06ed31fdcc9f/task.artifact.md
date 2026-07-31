@@ -1,0 +1,11 @@
+- [x] Update Models
+    - [x] `VendingMachineProductModel.java`
+    - [x] `OrderChild.java`
+- [x] Update Database Schema
+    - [x] `DatabaseContract.java` (v3 + new columns)
+    - [x] `DatabaseHelper.java` (`onUpgrade`)
+- [x] Update Database Mapping
+    - [x] `VendingDatabase.java` (values & map functions)
+- [x] Update Cart Logic
+    - [x] `CartManager.java`
+- [x] Verification

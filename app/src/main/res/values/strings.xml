@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">VENDIGENT</string>
+    <string name="welcome" translatable="false">Welcome!</string>
+    <string name="cola_" translatable="false">Coca Cola</string>
+    <string name="search_product">Search Product</string>
+    <string name="freshly_stocked">Freshly Stocked,\nReady for You!</string>
+    <string name="tap_anywhere">Tap anywhere to explore</string>
+    <string name="tap_to_start">Tap to Start</string>
+    <string name="choose_craving">Choose What You\'re Craving</string>
+    <string name="total_amount">Total Amount</string>
+    <string name="dispensed_successfully">Dispensed Successfully!</string>
+    <string name="payment_successful">Payment Successful!</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="your_item_is_dispensing">Your item is dispensing</string>
+    <string name="enter_pin">Enter pin</string>
+    <string name="invalid_pin">Invalid PIN. Please try again.</string>
+    <string name="enter_your_pin_to_continue">Enter your PIN to continue</string>
+    <string name="cancel">Cancel</string>
+    <string name="submit">Submit</string>
+    <string name="pin_require">Pin is required</string>
+    <string name="error">Error</string>
+    <string name="are_you_sure_you_want_to_cancel_order">Are you sure you want to remove this item?\n Your cart will be empty.</string>
+    <string name="are_you_sure_you_want_to_go_back">Are you sure you want to go back? \nYour cart will be emptied.</string>
+    <string name="yes_remove">Yes, Remove</string>
+    <string name="products_synced_successfully">Products synced successfully</string>
+    <string name="done">Done</string>
+    <string name="confirm">Confirm</string>
+    <string name="unexpected_response">Unexpected response format. Please try again later</string>
+    <string name="internet_error">Please check your internet connection and retry, if issue still pursue contact customer support.</string>
+    <string name="fields_req">Please fill all required fields</string>
+    <string name="invalid_email">Invalid Email Address</string>
+    <string name="vending_successful">Vending Registered Successful</string>
+    <string name="config_fail">Login successful, but failed to fetch configuration</string>
+    <string name="product_image">Product image</string>
+    <string name="increase_quantity">Increase quantity</string>
+    <string name="decrease_quantity">Decrease quantity</string>
+    <string name="remove_product">Remove product</string>
+    <string name="new_update">New update available</string>
+
+
+</resources>

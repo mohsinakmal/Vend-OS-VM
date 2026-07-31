@@ -1,0 +1,18 @@
+- [x] Update Database Schema
+    - [x] Modify `DatabaseContract.java` (ID to TEXT, increment version)
+    - [x] Update `DatabaseHelper.java` (`onUpgrade` logic)
+    - [x] Update `CategoryDbModel.java` (long to String ID)
+    - [x] Update `VendingMachineProductModel.java` (long to String ID)
+- [x] Enhance `VendingDatabase.java`
+    - [x] Add `clearCategoriesAndProducts()`
+    - [x] Add bulk insert methods
+    - [x] Update mapping logic for String IDs
+- [x] Implement `SyncProductsTask.java`
+    - [x] Fetch from `/products` endpoint
+    - [x] Parse JSON response
+    - [x] Perform DB sync in a transaction
+- [x] Integrate into `ProductsFragment.java`
+    - [x] Show/Hide loader
+    - [x] Trigger sync on fragment start
+    - [x] Load data from DB into adapters
+- [x] Verify build and sync functionality

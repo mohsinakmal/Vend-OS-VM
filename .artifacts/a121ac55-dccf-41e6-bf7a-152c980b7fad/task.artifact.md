@@ -1,0 +1,3 @@
+- [ ] Clean up redundant PRAGMA calls in `DatabaseHelper.java`
+- [ ] Audit and fix any potential query misuse in `VendingDatabase.java`
+- [ ] Verify fix in Logcat
